@@ -1,0 +1,1 @@
+{"name":"포켓몬 TV","short_name":"포켓몬 TV","description":"공식 무료 공개 포켓몬 애니메이션 모음","start_url":"./","scope":"./","display":"standalone","background_color":"#f5f7fc","theme_color":"#101b38","icons":[{"src":"assets/pokeball.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
